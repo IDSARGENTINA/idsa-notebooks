@@ -1,0 +1,9 @@
+id,afirmacion
+A1,"Con x1=4 y x2=7, el modelo predice 24,657803 miles de ARS; es una predicción dentro de los rangos observados."
+A2,"R²=0,997093 significa que el modelo acierta el 99,7093 % de las veces y garantiza buenas ventas en territorios nuevos."
+A3,"β1≈2,563535 miles de ARS por mil ARS de publicidad es una asociación predicha manteniendo fija la satisfacción en el modelo, no un efecto causal."
+A4,"β0≈9,075637 miles de ARS es el nivel base de las ventas sin publicidad ni satisfacción y un costo fijo."
+A5,"RMSE≈0,379346 miles de ARS es un error típico en esta muestra; no garantiza el mismo error en otro conjunto."
+A6,"Como β1≈2,563535 es mayor que β2≈0,761146, la publicidad es más importante que la satisfacción."
+A7,El modelo puede usarse para predecir cualquier territorio con x1=20 y x2=20.
+A8,"Con R²≈0,997093 y ocho sucursales, el modelo muestra asociación en esta muestra; no prueba causalidad ni desempeño futuro."

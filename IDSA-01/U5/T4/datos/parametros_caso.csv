@@ -1,0 +1,5 @@
+parametro,valor,unidad
+mu,30,minutos
+sigma,8,minutos
+n,64,observaciones
+n_alt,16,observaciones

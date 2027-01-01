@@ -1,0 +1,5 @@
+estado,alerta,pedidos
+fraude,si,180
+fraude,no,20
+legitimo,si,784
+legitimo,no,9016

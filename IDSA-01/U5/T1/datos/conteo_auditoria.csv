@@ -1,0 +1,5 @@
+estado,alerta,facturas
+error,si,400
+error,no,100
+correcta,si,950
+correcta,no,8550

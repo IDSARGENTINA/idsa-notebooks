@@ -1,0 +1,6 @@
+modelo,parametro,valor,unidad
+binomial,n,15,ensayos
+binomial,p,0.2,probabilidad
+poisson,lambda,1.5,reclamos/dia
+normal,mu,100,puntos
+normal,sigma,15,puntos

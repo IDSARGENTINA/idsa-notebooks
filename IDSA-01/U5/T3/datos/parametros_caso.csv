@@ -1,0 +1,6 @@
+modelo,parametro,valor,unidad
+binomial,n,20,ensayos
+binomial,p,0.15,probabilidad
+poisson,lambda,2.4,llamadas/hora
+normal,mu,25,minutos
+normal,sigma,5,minutos
