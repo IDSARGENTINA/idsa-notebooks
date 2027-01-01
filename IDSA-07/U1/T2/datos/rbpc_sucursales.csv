@@ -1,0 +1,11 @@
+sucursal,tipo,tamano,visitas_mes,prestamos_mes,satisfaccion,espera_min,tiene_sala
+S1 Alameda,Central,Grande,8400,3120,4,12,Sí
+S2 Bodega,Barrial,Chica,5200,1850,4,18,No
+S3 Cumbre,Barrial,Mediana,6100,2200,3,25,No
+S4 Dársena,Central,Mediana,7600,2600,4,15,Sí
+S5 Estación,Móvil,Chica,3100,900,3,20,No
+S6 Faro,Barrial,Grande,4800,1500,5,9,Sí
+S7 Muelle,Móvil,Chica,2900,760,3,28,No
+S8 Parque,Barrial,Mediana,5600,1950,4,14,No
+S9 Ribera,Central,Grande,7200,2550,4,11,Sí
+S10 Túnel,Móvil,Mediana,3400,980,2,45,No
