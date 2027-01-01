@@ -1,0 +1,9 @@
+sucursal,tipo,tamano,visitas_mes,prestamos_mes,satisfaccion,espera_min,tiene_sala
+P1 Alondra,Central,Grande,3600,1200,4,13,Sí
+P2 Brisa,Barrial,Chica,4100,1350,4,16,No
+P3 Caleta,Central,Mediana,5200,1700,5,12,Sí
+P4 Dunas,Barrial,Chica,2800,850,3,21,No
+P5 Ensenada,Móvil,Chica,4700,1500,4,14,No
+P6 Fogón,Barrial,Grande,3900,1250,3,18,Sí
+P7 Golfo,Central,Grande,5500,1800,4,11,Sí
+P8 Horizonte,Móvil,Mediana,3100,950,2,24,No
