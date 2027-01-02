@@ -1,0 +1,241 @@
+id_visita,grupo,espera_min,satisfecho,canal
+AB001,Control,14.8666015739,1,Presencial
+AB002,Control,12.5027640631,1,Presencial
+AB003,Control,16.6517162939,0,Presencial
+AB004,Tratamiento,20.3523078892,0,Presencial
+AB005,Tratamiento,17.6529022548,0,En línea
+AB006,Tratamiento,17.8952621698,1,Presencial
+AB007,Tratamiento,21.3084464544,1,Presencial
+AB008,Tratamiento,20.9805370202,0,Presencial
+AB009,Tratamiento,7.6070830616,1,Presencial
+AB010,Tratamiento,7.318753619,1,Presencial
+AB011,Tratamiento,25.745732916,1,Presencial
+AB012,Tratamiento,24.350399552,1,Presencial
+AB013,Tratamiento,27.9279163673,0,Presencial
+AB014,Control,12.7301829783,0,Presencial
+AB015,Tratamiento,24.7963837036,1,Telefónico
+AB016,Tratamiento,13.8335815554,1,Presencial
+AB017,Control,13.3189369152,1,Presencial
+AB018,Control,46.7076908242,0,Telefónico
+AB019,Tratamiento,10.8629848053,1,Presencial
+AB020,Tratamiento,15.2857931908,1,Telefónico
+AB021,Tratamiento,18.9210996205,1,Telefónico
+AB022,Control,30.2887207758,1,En línea
+AB023,Control,49.0464776009,0,Telefónico
+AB024,Tratamiento,10.6052133902,1,Presencial
+AB025,Tratamiento,10.1068905649,1,Presencial
+AB026,Tratamiento,7.7048741888,1,Presencial
+AB027,Tratamiento,30.6438438529,0,Telefónico
+AB028,Control,11.7400251545,1,Telefónico
+AB029,Control,15.7250151583,1,Presencial
+AB030,Tratamiento,18.3963855018,1,Presencial
+AB031,Tratamiento,17.4156993271,0,Presencial
+AB032,Tratamiento,14.0050944309,0,Presencial
+AB033,Control,38.11108607,1,Telefónico
+AB034,Tratamiento,35.3579015076,1,Presencial
+AB035,Control,41.6341241715,1,Presencial
+AB036,Tratamiento,19.4717358368,1,Telefónico
+AB037,Control,12.390697338,1,Presencial
+AB038,Tratamiento,8.3103506016,0,Telefónico
+AB039,Control,27.1317139224,0,Presencial
+AB040,Control,15.2879070695,1,Presencial
+AB041,Tratamiento,41.4508347015,1,Presencial
+AB042,Control,24.9739067079,1,Presencial
+AB043,Control,32.570094384,1,En línea
+AB044,Control,16.492058323,0,Telefónico
+AB045,Control,11.8459790625,1,Telefónico
+AB046,Control,21.0993688173,0,Presencial
+AB047,Tratamiento,11.2611741698,1,Telefónico
+AB048,Tratamiento,31.4404767453,0,Presencial
+AB049,Control,26.3671874602,0,Telefónico
+AB050,Control,28.3816444499,1,Presencial
+AB051,Control,35.4094731189,1,En línea
+AB052,Tratamiento,12.5489253525,0,En línea
+AB053,Control,25.3069250665,0,Presencial
+AB054,Control,11.4278230155,1,Presencial
+AB055,Control,22.6053121155,1,Presencial
+AB056,Tratamiento,16.9559179992,1,Presencial
+AB057,Control,21.8280341755,0,Presencial
+AB058,Control,43.0928817793,1,Presencial
+AB059,Control,13.0798546935,0,Presencial
+AB060,Control,16.0258021645,1,Presencial
+AB061,Tratamiento,39.5884962173,0,Presencial
+AB062,Tratamiento,12.85647912,1,Telefónico
+AB063,Control,11.2242396801,0,Presencial
+AB064,Control,12.6159188316,0,Presencial
+AB065,Control,14.5939610805,1,Presencial
+AB066,Tratamiento,34.2421594001,1,Telefónico
+AB067,Control,19.1523785839,0,Presencial
+AB068,Control,18.0144169051,1,Presencial
+AB069,Control,19.977845575,1,Presencial
+AB070,Control,13.9390219542,1,En línea
+AB071,Tratamiento,8.5197110647,0,En línea
+AB072,Control,22.8763673464,1,En línea
+AB073,Tratamiento,9.513765745,0,Presencial
+AB074,Tratamiento,14.9046238556,1,Telefónico
+AB075,Control,11.5309639507,1,Telefónico
+AB076,Tratamiento,13.0134974484,1,Presencial
+AB077,Control,14.1965981748,1,En línea
+AB078,Control,10.8274405187,1,Telefónico
+AB079,Tratamiento,22.354348916,1,Telefónico
+AB080,Control,18.3815291325,0,Telefónico
+AB081,Tratamiento,16.5143506927,0,En línea
+AB082,Tratamiento,21.9947010489,0,Presencial
+AB083,Control,15.5774834465,0,Telefónico
+AB084,Tratamiento,33.2279953713,1,Presencial
+AB085,Tratamiento,14.1792873034,1,Presencial
+AB086,Control,20.6377302697,1,Telefónico
+AB087,Tratamiento,32.2984474377,1,Telefónico
+AB088,Control,11.6350257992,1,Telefónico
+AB089,Tratamiento,19.7576006539,0,Telefónico
+AB090,Tratamiento,68.1828517988,1,En línea
+AB091,Control,40.3378061216,1,Telefónico
+AB092,Tratamiento,14.7188176041,1,Telefónico
+AB093,Tratamiento,10.478528879,1,En línea
+AB094,Control,31.9565395874,1,Telefónico
+AB095,Tratamiento,46.4896177512,1,En línea
+AB096,Tratamiento,8.4145393694,1,Telefónico
+AB097,Tratamiento,22.7259872301,0,Presencial
+AB098,Control,13.812337559,1,Telefónico
+AB099,Control,11.1237662164,1,Telefónico
+AB100,Tratamiento,16.2999572195,1,Presencial
+AB101,Control,25.649739475,1,Presencial
+AB102,Control,23.4381555939,1,Presencial
+AB103,Control,17.1442480157,1,Telefónico
+AB104,Tratamiento,16.7329482263,1,Telefónico
+AB105,Tratamiento,9.1724702024,0,Presencial
+AB106,Control,14.7294841146,0,Telefónico
+AB107,Control,24.650140066,1,Presencial
+AB108,Control,16.9777473324,0,Telefónico
+AB109,Control,17.3131618362,1,En línea
+AB110,Control,12.2796979313,0,Telefónico
+AB111,Tratamiento,15.6804580162,1,Presencial
+AB112,Control,18.1965276353,0,Telefónico
+AB113,Control,11.9529050383,1,En línea
+AB114,Tratamiento,8.733078669,0,Telefónico
+AB115,Control,28.829963168,1,Presencial
+AB116,Tratamiento,18.1430082991,1,Telefónico
+AB117,Tratamiento,8.0035023217,1,En línea
+AB118,Tratamiento,7.9030681558,1,Presencial
+AB119,Control,13.5630264568,0,Presencial
+AB120,Control,15.4317959294,1,Telefónico
+AB121,Tratamiento,10.2293985781,0,En línea
+AB122,Control,13.6870153879,1,Presencial
+AB123,Control,37.1392859576,0,Presencial
+AB124,Control,12.8455784716,1,En línea
+AB125,Tratamiento,7.2242774856,1,Telefónico
+AB126,Tratamiento,13.66466746,1,Presencial
+AB127,Tratamiento,8.6258844103,1,Presencial
+AB128,Tratamiento,15.0935795151,1,Presencial
+AB129,Control,15.8744383538,1,Telefónico
+AB130,Tratamiento,12.3982728299,0,Telefónico
+AB131,Control,14.0670985135,1,Telefónico
+AB132,Tratamiento,50.2406496183,1,En línea
+AB133,Control,12.9621279389,1,Presencial
+AB134,Control,31.3736756567,1,En línea
+AB135,Control,29.7819083359,0,En línea
+AB136,Control,55.8970427827,0,En línea
+AB137,Control,20.8662640548,0,Presencial
+AB138,Control,33.9035298208,1,Presencial
+AB139,Tratamiento,23.5086325209,0,Presencial
+AB140,Tratamiento,13.3343287128,1,Telefónico
+AB141,Control,18.9548340308,1,Presencial
+AB142,Control,13.1987827623,0,En línea
+AB143,Control,15.0053514222,1,Telefónico
+AB144,Control,44.7607005909,1,Presencial
+AB145,Tratamiento,8.841313665,1,Presencial
+AB146,Tratamiento,26.7835158455,1,Telefónico
+AB147,Tratamiento,14.3562452572,0,Presencial
+AB148,Tratamiento,14.5360574944,1,Telefónico
+AB149,Control,24.0284006836,0,Presencial
+AB150,Control,13.4403426965,0,Presencial
+AB151,Tratamiento,43.6879350965,0,Presencial
+AB152,Tratamiento,20.6619977206,1,En línea
+AB153,Tratamiento,29.2033763503,1,Telefónico
+AB154,Tratamiento,17.1834384883,0,Telefónico
+AB155,Control,12.0608210834,1,En línea
+AB156,Control,16.1791576614,0,Telefónico
+AB157,Tratamiento,11.9581584254,1,Presencial
+AB158,Tratamiento,12.2496290675,1,Telefónico
+AB159,Control,39.1713484637,1,Presencial
+AB160,Tratamiento,10.9941406359,0,Telefónico
+AB161,Control,17.8351079897,0,Presencial
+AB162,Tratamiento,8.2071265583,0,Presencial
+AB163,Tratamiento,9.0609881032,1,Telefónico
+AB164,Tratamiento,15.4813792078,0,Presencial
+AB165,Control,21.5800492965,1,Presencial
+AB166,Control,16.3345579585,0,Presencial
+AB167,Control,18.5695146532,0,En línea
+AB168,Control,30.8185779085,0,Presencial
+AB169,Control,14.459995817,1,Telefónico
+AB170,Tratamiento,9.8658408058,1,Telefónico
+AB171,Tratamiento,11.8152318906,1,Presencial
+AB172,Control,19.7659333806,1,Presencial
+AB173,Control,15.1457729957,0,Telefónico
+AB174,Control,16.8135918073,1,Presencial
+AB175,Control,51.9755094672,0,En línea
+AB176,Tratamiento,20.0509890866,1,Presencial
+AB177,Tratamiento,12.7016416724,1,Presencial
+AB178,Control,74.6547996078,1,Presencial
+AB179,Tratamiento,15.883156637,1,Presencial
+AB180,Tratamiento,11.5347613237,1,Telefónico
+AB181,Control,22.0814104502,0,Telefónico
+AB182,Tratamiento,7.5101423027,0,Presencial
+AB183,Control,17.4845597723,1,Presencial
+AB184,Control,10.9253810077,1,Presencial
+AB185,Tratamiento,29.9003606059,0,En línea
+AB186,Control,12.1697457044,0,Telefónico
+AB187,Tratamiento,25.2609557995,1,En línea
+AB188,Tratamiento,10.3532678194,0,Presencial
+AB189,Control,21.3372311469,0,Presencial
+AB190,Tratamiento,37.9931912671,1,En línea
+AB191,Tratamiento,21.6462940368,1,Presencial
+AB192,Tratamiento,9.3988356857,1,Telefónico
+AB193,Control,36.2423165974,1,Telefónico
+AB194,Tratamiento,10.733354077,1,Telefónico
+AB195,Control,33.2177526421,0,Telefónico
+AB196,Tratamiento,13.1727589715,1,Telefónico
+AB197,Control,61.8506386043,1,Presencial
+AB198,Tratamiento,26.2525527821,1,Telefónico
+AB199,Tratamiento,9.7472426978,1,Telefónico
+AB200,Tratamiento,55.9353934476,1,Presencial
+AB201,Tratamiento,18.6556557226,1,Telefónico
+AB202,Tratamiento,11.674114601,0,En línea
+AB203,Control,27.9499339992,1,Telefónico
+AB204,Control,26.0029437658,1,Telefónico
+AB205,Tratamiento,7.4140372505,1,Telefónico
+AB206,Tratamiento,11.1268578821,0,Presencial
+AB207,Tratamiento,13.4982745648,1,Presencial
+AB208,Control,19.3533292449,1,Presencial
+AB209,Tratamiento,11.3971285013,1,En línea
+AB210,Tratamiento,9.9857141868,1,En línea
+AB211,Tratamiento,12.1029412009,0,Presencial
+AB212,Control,11.0241515108,0,En línea
+AB213,Control,22.3404177673,0,Telefónico
+AB214,Control,23.7295420112,1,Presencial
+AB215,Control,11.3255868371,0,Telefónico
+AB216,Tratamiento,7.1305952787,1,En línea
+AB217,Tratamiento,9.2850784025,1,Presencial
+AB218,Tratamiento,16.0896091486,1,Telefónico
+AB219,Control,20.4135916386,0,Telefónico
+AB220,Control,17.6585159809,0,Presencial
+AB221,Control,18.7605820407,1,Telefónico
+AB222,Tratamiento,8.9506098053,1,Telefónico
+AB223,Control,14.3275529189,0,Presencial
+AB224,Tratamiento,7.8035307354,1,En línea
+AB225,Tratamiento,8.1048495381,0,Telefónico
+AB226,Control,27.5336451181,1,Presencial
+AB227,Control,20.1936822917,0,En línea
+AB228,Control,23.153876876,0,En línea
+AB229,Tratamiento,27.3410378662,1,Presencial
+AB230,Tratamiento,36.5978579032,1,Telefónico
+AB231,Tratamiento,23.9215729521,1,Presencial
+AB232,Tratamiento,23.1104431564,1,Presencial
+AB233,Control,29.2962193265,1,Presencial
+AB234,Tratamiento,9.629893014,0,En línea
+AB235,Tratamiento,28.5474155707,1,Presencial
+AB236,Control,19.5578055354,1,En línea
+AB237,Control,34.6321951789,1,Telefónico
+AB238,Control,24.3351249542,1,Presencial
+AB239,Tratamiento,19.1930183942,1,Telefónico
+AB240,Control,26.7431829576,0,Presencial
